@@ -1,0 +1,14 @@
+# Render Blueprint for the Solar Guide Pakistan price backend (free web service).
+# Deploy from the Render dashboard with New > Blueprint, or create the
+# Web Service manually and use the same settings. No database, no disk,
+# no secrets. The service is public read-only price data.
+services:
+  - type: web
+    name: solar-price-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    autoDeployTrigger: commit
+    healthCheckPath: /health
+    envVars: []
