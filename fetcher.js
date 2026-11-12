@@ -125,9 +125,9 @@ function parseSolarrate(text) {
 
 function parseCheckprice(text) {
   const prices = {}; const notes = []; const conflicts = [];
-  const upd = text.match(/Live Daily Update:\s*(\d+ \w+ \d{4}) – (\d+:\d+ [AP]M)/i);
+  const upd = text.match(/(?:Live Daily Update|Last Updated):\s*(\d+ \w+ \d{4}) – (\d+:\d+ [AP]M)/i);
   const source_date = upd ? `${upd[1]} ${upd[2]} PKT` : null;
-  const tier = rangeRs(text, /Tier-1 Per Watt Benchmark\s*Rs\.?\s*([\d.]+)\s*[–-]\s*([\d.]+)\s*\/\s*W/i);
+  const tier = rangeRs(text, /Tier-1 Per Watt(?: Benchmark)?\s*Rs\.?\s*([\d.]+)\s*[–-]\s*([\d.]+)\s*\/\s*W/i);
   if (tier) prices.tier1_per_watt_pkr = tier;
   const plate = rangeRs(text, /585W Single Plate Top Selling\s*Rs\.?\s*([\d,]+)\s*[–-]\s*([\d,]+)/i) || rangeRs(text, /585 Watt Plate Residential Standard \(Top Selling\) Rs\.?\s*([\d,]+)\s*[–-]\s*([\d,]+)/i);
   if (plate) prices.plate_585w_pkr = plate;
