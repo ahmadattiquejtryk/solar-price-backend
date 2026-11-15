@@ -29,10 +29,9 @@ const SOURCES = [
   { id: 'solarrate', name: 'SolarRate', url: 'https://solarrate.pk/', kind: 'panels' },
   { id: 'checkprice', name: 'CheckPrice', url: 'https://checkprice.pk/solar-panel-price-in-pakistan-today/', kind: 'panels' },
   { id: 'solarpricepakistan', name: 'Solar Price Pakistan (Karachi)', url: 'https://solarpricepakistan.com.pk/solar-panel-price-in-karachi/', kind: 'panels' },
-  { id: 'jbmssolar', name: 'JBMS Solar', url: 'https://jbmssolar.pk/', kind: 'panels' },
+  { id: 'jbmssolar', name: 'JBMS Solar', url: 'https://jbmssolar.pk/', kind: 'panels', dealerOnly: true },
   { id: 'billhub', name: 'BillHub', url: 'https://billhub.pk/inverter-price-pakistan', kind: 'inverters' },
   { id: 'solarpanelmarket', name: 'Solar Panel Market (10 kW systems)', url: 'https://solarpanelmarket.pk/10kw-solar-system-price-in-pakistan/', kind: 'systems' },
-  { id: 'priceguide', name: 'PriceGuide.pk', url: 'https://priceguide.pk/', kind: 'panels', unreliable: true },
   { id: 'nepra', name: 'NEPRA', url: 'https://nepra.org.pk/', kind: 'rules', rulesOnly: true },
 ];
 
@@ -119,7 +118,6 @@ function parseSolarrate(text) {
   const plate585 = rangeRs(text, /585 W Rs ([\d,]+) typical Rs ([\d.]+)\/W/i);
   if (plate585) prices.plate_585w_typical_pkr = plate585.min;
   notes.push('Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below.');
-  if (brands['Longi'] && brands['Jinko']) conflicts.push('Solarrate typical Longi/Jinko ~Rs 41/W vs JBMS Solar table Rs 44-45/W on 4 Nov 2026 - different dealer sets and JBMS adds 17% GST in its panel price formula; shown as separate ranges, not averaged.');
   return { prices, source_date, notes, conflicts, ok: !!typical };
 }
 
@@ -238,19 +236,9 @@ function parseSolarPanelMarket(text) {
   return { prices, source_date: 'November 2026 (page heading)', notes, conflicts: [], ok: !!(on && hy) };
 }
 
-function parsePriceguide(text) {
-  // PROVISIONAL only - this source has never returned a body in testing
-  // (empty reply, curl 52, 3 attempts on 8 Nov 2026). Only runs if a fetch
-  // ever succeeds. Do not trust a result from this parser without a fetch.
-  const prices = {}; const notes = [];
-  const upd = text.match(/Last verified:\s*(\d+(?:st|nd|rd|th)? \w+ \d{4})/i);
-  const longi = text.match(/Longi solar, mono perc, Hi-MO, 580W\s*\|\s*Rs (\d+)\s*\|\s*Rs ([\d,]+)/i);
-  const jinko = text.match(/Jinko Solar\. Mono-PERC, N-type, 600W\s*\|\s*Rs (\d+)\s*\|\s*Rs ([\d,]+)/i);
-  if (longi) prices.longi_580w = { per_watt_pkr: num(longi[1]), per_plate_pkr: num(longi[2]) };
-  if (jinko) prices.jinko_600w = { per_watt_pkr: num(jinko[1]), per_plate_pkr: num(jinko[2]) };
-  notes.push('PROVISIONAL parser - priceguide.pk returned an empty reply in every test on 8 Nov 2026, so this parser has not been verified against a live body.');
-  return { prices, source_date: upd ? upd[1] : null, notes, conflicts: [], ok: !!(longi && jinko) };
-}
+// priceguide.pk REMOVED 15 Nov 2026: dead since 8 Nov 2026 (empty reply after
+// TLS on every attempt, never returned a body). Its provisional parser was
+// deleted with it. Do not re-add without a verified live fetch.
 
 function parseNepra(text) {
   // Rules only. Homepage has no clear tariff figure (checked 8 Nov 2026:
@@ -268,7 +256,7 @@ function parseNepra(text) {
 const PARSERS = {
   solarrate: parseSolarrate, checkprice: parseCheckprice, solarpricepakistan: parseSolarPricePakistan,
   jbmssolar: parseJbms, billhub: parseBillhub, solarpanelmarket: parseSolarPanelMarket,
-  priceguide: parsePriceguide, nepra: parseNepra,
+  nepra: parseNepra,
 };
 
 async function runOnce() {
@@ -282,7 +270,7 @@ async function runOnce() {
       try {
         const parsed = PARSERS[source.id](fetched.text);
         if (source.rulesOnly || parsed.ok) {
-          results.push({ id: source.id, name: source.name, url: source.url, kind: source.kind, status: 'ok', http_status: fetched.httpStatus, checked_at: fetched.fetchedAt, prices: parsed.prices, source_date: parsed.source_date, notes: parsed.notes || [], conflicts: parsed.conflicts || [] });
+          results.push({ id: source.id, name: source.name, url: source.url, kind: source.kind, status: 'ok', http_status: fetched.httpStatus, checked_at: fetched.fetchedAt, prices: parsed.prices, source_date: parsed.source_date, notes: parsed.notes || [], conflicts: parsed.conflicts || [], dealer_only: !!source.dealerOnly });
         } else {
           results.push({ id: source.id, name: source.name, url: source.url, kind: source.kind, status: 'failed', error: 'parse failed: no expected price pattern found in the fetched page (page may have changed layout)', checked_at: fetched.fetchedAt, prices: null, source_date: parsed.source_date || null, notes: parsed.notes || [] });
         }

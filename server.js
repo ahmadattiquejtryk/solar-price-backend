@@ -17,7 +17,7 @@ const { SOURCES, runOnce } = require('./fetcher');
 const PORT = process.env.PORT || 3000;
 const STORE_PATH = path.join(__dirname, 'prices.json');
 const ALLOWED_ORIGINS = ['https://solar.ahmadattique.com', 'https://muse.ai'];
-const CORE_IDS = ['solarrate', 'checkprice', 'solarpricepakistan', 'jbmssolar', 'billhub', 'solarpanelmarket'];
+const CORE_IDS = ['solarrate', 'checkprice', 'solarpricepakistan', 'billhub', 'solarpanelmarket'];
 const STALE_AFTER_HOURS = 4;
 
 function pktNow() {
