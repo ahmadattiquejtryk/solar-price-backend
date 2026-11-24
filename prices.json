@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-11-24T09:17:21+05:00",
-  "last_checked_utc": "2026-11-24T04:17:21.886Z",
+  "last_checked_pkt": "2026-11-24T23:32:36+05:00",
+  "last_checked_utc": "2026-11-24T18:32:36.653Z",
   "data_age_hours": 0,
-  "status": "fresh",
+  "status": "stale",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-11-24T12:00:00+05:00",
+  "next_run_pkt": "2026-11-25T00:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:09.124Z",
+      "checked_at": "2026-11-24T18:32:21.983Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -42,7 +42,7 @@
             "per_watt_pkr": 43,
             "listings": 16,
             "per_plate_pkr": {
-              "min": 21587,
+              "min": 21528,
               "max": 31175
             }
           },
@@ -75,8 +75,8 @@
           "5kw": {
             "pkr": {
               "min": 399008,
-              "max": 587749,
-              "raw": "5 kW system Rs 399,008 – Rs 587,749"
+              "max": 587349,
+              "raw": "5 kW system Rs 399,008 – Rs 587,349"
             },
             "note": "Panels, inverter and installation, no battery"
           },
@@ -99,7 +99,7 @@
         },
         "plate_585w_typical_pkr": 22113
       },
-      "source_date": "23 Nov 2026 1:03 pm PKT",
+      "source_date": "24 Nov 2026 3:18 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:11.388Z",
+      "checked_at": "2026-11-24T18:32:24.850Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -170,9 +170,9 @@
       "name": "Solar Price Pakistan (Karachi)",
       "url": "https://solarpricepakistan.com.pk/solar-panel-price-in-karachi/",
       "kind": "panels",
-      "status": "ok",
-      "http_status": 200,
-      "checked_at": "2026-11-24T04:17:12.669Z",
+      "status": "failed",
+      "error": "fetch failed",
+      "checked_at": "2026-11-24T18:32:25.925Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -232,11 +232,9 @@
         }
       },
       "source_date": "19 November 2026 (Karachi wholesale)",
-      "notes": [
-        "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
-      ],
-      "conflicts": [],
-      "dealer_only": false
+      "notes": [],
+      "kept_last_good_from": "2026-11-24T04:17:12.669Z",
+      "note": "Fetch or parse failed this run; last good value kept, not invented."
     },
     {
       "id": "jbmssolar",
@@ -245,7 +243,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:15.063Z",
+      "checked_at": "2026-11-24T18:32:28.107Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +302,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:18.145Z",
+      "checked_at": "2026-11-24T18:32:30.968Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +473,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:20.704Z",
+      "checked_at": "2026-11-24T18:32:35.475Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +519,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T04:17:21.886Z",
+      "checked_at": "2026-11-24T18:32:36.653Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -555,7 +553,7 @@
           "max": 47,
           "raw": "Most listings : Rs 37.5 – 47.0 /W"
         },
-        "source_date": "23 Nov 2026 1:03 pm PKT"
+        "source_date": "24 Nov 2026 3:18 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -589,7 +587,7 @@
           "per_watt_pkr": 43,
           "listings": 16,
           "per_plate_pkr": {
-            "min": 21587,
+            "min": 21528,
             "max": 31175
           }
         },
@@ -610,62 +608,7 @@
           }
         }
       },
-      "solarpricepakistan_karachi": {
-        "Longi": {
-          "per_watt_pkr": {
-            "min": 42.6,
-            "max": 46.2
-          }
-        },
-        "JA Solar": {
-          "per_watt_pkr": {
-            "min": 39.75,
-            "max": 42.5
-          }
-        },
-        "Jinko": {
-          "per_watt_pkr": {
-            "min": 40.65,
-            "max": 43.75
-          }
-        },
-        "Canadian": {
-          "per_watt_pkr": {
-            "min": 41.65,
-            "max": 45.1
-          }
-        },
-        "Trina": {
-          "per_watt_pkr": {
-            "min": 39.3,
-            "max": 42.15
-          }
-        },
-        "Astronergy": {
-          "per_watt_pkr": {
-            "min": 39,
-            "max": 41
-          }
-        },
-        "Inverex": {
-          "per_watt_pkr": {
-            "min": 43,
-            "max": 56
-          }
-        },
-        "Crown": {
-          "per_watt_pkr": {
-            "min": 42,
-            "max": 42.25
-          }
-        },
-        "AIKO": {
-          "per_watt_pkr": {
-            "min": 41,
-            "max": 44
-          }
-        }
-      },
+      "solarpricepakistan_karachi": null,
       "checkprice_brand_table": {
         "Jinko Solar N-Type 585W Tiger Neo": {
           "min": 39.55,
@@ -932,8 +875,8 @@
       "5kw": {
         "pkr": {
           "min": 399008,
-          "max": 587749,
-          "raw": "5 kW system Rs 399,008 – Rs 587,749"
+          "max": 587349,
+          "raw": "5 kW system Rs 399,008 – Rs 587,349"
         },
         "note": "Panels, inverter and installation, no battery"
       },
