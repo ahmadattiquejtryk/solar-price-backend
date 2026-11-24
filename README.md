@@ -132,6 +132,28 @@ curl localhost:3000/api/prices
 curl -X POST localhost:3000/api/refresh
 ```
 
+## Free hosting via GitHub Actions (since 24 Nov 2026 - Render suspended)
+
+Render's free tier suspended this service on 21 Nov 2026 (shared 750
+instance-hours/month ran out). The replacement needs no server at all:
+
+- `.github/workflows/refresh-prices.yml` runs every 4 hours
+  (00/04/08/12/16/20 PKT) on GitHub's free runners: 6 runs/day, ~2 min
+  each, ~360 min/month of the 2,000 free minutes on a private repo
+  (unlimited if the repo is public).
+- `scripts/build-static-prices.js` runs the same fetcher and writes
+  `prices.json` in the exact `GET /api/prices` shape the site reads
+  (same merge rule: a failed source keeps its last good value, status
+  goes stale, nothing is invented).
+- The site then fetches `prices.json` as a static file. Two serve
+  options: make this repo public and fetch from
+  `raw.githubusercontent.com` (sends `Access-Control-Allow-Origin: *`,
+  5-minute cache), or have Actions upload the file to Hostinger and
+  serve it same-origin from `solar.ahmadattique.com/prices.json`.
+- Caveat: `data_age_hours` in the static file is frozen at its build
+  value (0), so the file's own `last_checked_pkt` is the honest age;
+  the next scheduled run overwrites it within 4 hours.
+
 ## Deploy (Render free tier, same pattern as the Project CRM)
 
 The code was **not** deployed in this task. Deploy steps for Ahmad:
