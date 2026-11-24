@@ -1,0 +1,39 @@
+# Refresh solar prices every 4 hours and commit prices.json - no server.
+# Free on GitHub Free: 6 runs/day, ~2 min each, ~360 min/month of the
+# 2,000 free minutes for a private repo (unlimited if the repo is public).
+# Schedule is 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 PKT (UTC+5),
+# i.e. 19:00, 23:00, 03:00, 07:00, 11:00, 15:00 UTC.
+# The site then fetches prices.json as a static file; no Render service,
+# no instance hours, nothing to suspend. Manual runs via workflow_dispatch.
+name: Refresh solar prices
+
+on:
+  schedule:
+    - cron: '0 19,23,3,7,11,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-prices
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch and build prices.json
+        run: node scripts/build-static-prices.js
+      - name: Commit if changed
+        run: |
+          git config user.name "Solar Guide Pakistan bot"
+          git config user.email "ahmadattique@infonavigators.com"
+          git add prices.json
+          git diff --cached --quiet || git commit -m "Prices refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
