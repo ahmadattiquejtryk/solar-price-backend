@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-11-24T23:32:36+05:00",
-  "last_checked_utc": "2026-11-24T18:32:36.653Z",
+  "last_checked_pkt": "2026-11-25T07:53:23+05:00",
+  "last_checked_utc": "2026-11-25T02:53:23.454Z",
   "data_age_hours": 0,
   "status": "stale",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-11-25T00:00:00+05:00",
+  "next_run_pkt": "2026-11-25T08:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:21.983Z",
+      "checked_at": "2026-11-25T02:53:10.832Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:24.850Z",
+      "checked_at": "2026-11-25T02:53:13.048Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -127,9 +127,9 @@
         },
         "brand_table_per_watt_pkr": {
           "Jinko Solar N-Type 585W Tiger Neo": {
-            "min": 39.55,
-            "max": 41.05,
-            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.55 – 41.05"
+            "min": 39.5,
+            "max": 41,
+            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.50 – 41.00"
           },
           "Canadian Solar TOPCon 585W": {
             "min": 42.1,
@@ -137,9 +137,9 @@
             "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 42.10 – 43.50"
           },
           "Longi Solar Hi-MO 7 610W": {
-            "min": 45.26,
-            "max": 46.66,
-            "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.26 – 46.66"
+            "min": 45.16,
+            "max": 46.56,
+            "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.16 – 46.56"
           },
           "JA Solar N-Type 590W": {
             "min": 40.5,
@@ -158,7 +158,7 @@
           }
         }
       },
-      "source_date": "23 November 2026 07:29 AM PKT",
+      "source_date": "25 November 2026 07:29 AM PKT",
       "notes": [
         "Hero benchmark and brand table are kept separately - they disagree on this page."
       ],
@@ -172,69 +172,10 @@
       "kind": "panels",
       "status": "failed",
       "error": "fetch failed",
-      "checked_at": "2026-11-24T18:32:25.925Z",
-      "prices": {
-        "brand_per_watt_karachi_pkr": {
-          "Longi": {
-            "per_watt_pkr": {
-              "min": 42.6,
-              "max": 46.2
-            }
-          },
-          "JA Solar": {
-            "per_watt_pkr": {
-              "min": 39.75,
-              "max": 42.5
-            }
-          },
-          "Jinko": {
-            "per_watt_pkr": {
-              "min": 40.65,
-              "max": 43.75
-            }
-          },
-          "Canadian": {
-            "per_watt_pkr": {
-              "min": 41.65,
-              "max": 45.1
-            }
-          },
-          "Trina": {
-            "per_watt_pkr": {
-              "min": 39.3,
-              "max": 42.15
-            }
-          },
-          "Astronergy": {
-            "per_watt_pkr": {
-              "min": 39,
-              "max": 41
-            }
-          },
-          "Inverex": {
-            "per_watt_pkr": {
-              "min": 43,
-              "max": 56
-            }
-          },
-          "Crown": {
-            "per_watt_pkr": {
-              "min": 42,
-              "max": 42.25
-            }
-          },
-          "AIKO": {
-            "per_watt_pkr": {
-              "min": 41,
-              "max": 44
-            }
-          }
-        }
-      },
-      "source_date": "19 November 2026 (Karachi wholesale)",
-      "notes": [],
-      "kept_last_good_from": "2026-11-24T04:17:12.669Z",
-      "note": "Fetch or parse failed this run; last good value kept, not invented."
+      "checked_at": "2026-11-25T02:53:15.724Z",
+      "prices": null,
+      "source_date": null,
+      "notes": []
     },
     {
       "id": "jbmssolar",
@@ -243,7 +184,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:28.107Z",
+      "checked_at": "2026-11-25T02:53:17.356Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -302,7 +243,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:30.968Z",
+      "checked_at": "2026-11-25T02:53:20.144Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -473,7 +414,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:35.475Z",
+      "checked_at": "2026-11-25T02:53:22.194Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -519,7 +460,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-24T18:32:36.653Z",
+      "checked_at": "2026-11-25T02:53:23.454Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -562,7 +503,7 @@
           "max": 46,
           "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
         },
-        "source_date": "23 November 2026 07:29 AM PKT"
+        "source_date": "25 November 2026 07:29 AM PKT"
       }
     ],
     "brand_per_watt_by_source": {
@@ -611,9 +552,9 @@
       "solarpricepakistan_karachi": null,
       "checkprice_brand_table": {
         "Jinko Solar N-Type 585W Tiger Neo": {
-          "min": 39.55,
-          "max": 41.05,
-          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.55 – 41.05"
+          "min": 39.5,
+          "max": 41,
+          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.50 – 41.00"
         },
         "Canadian Solar TOPCon 585W": {
           "min": 42.1,
@@ -621,9 +562,9 @@
           "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 42.10 – 43.50"
         },
         "Longi Solar Hi-MO 7 610W": {
-          "min": 45.26,
-          "max": 46.66,
-          "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.26 – 46.66"
+          "min": 45.16,
+          "max": 46.56,
+          "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.16 – 46.56"
         },
         "JA Solar N-Type 590W": {
           "min": 40.5,
