@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-11-27T16:39:23+05:00",
-  "last_checked_utc": "2026-11-27T11:39:23.139Z",
+  "last_checked_pkt": "2026-11-28T04:07:59+05:00",
+  "last_checked_utc": "2026-11-27T23:07:59.366Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-11-27T20:00:00+05:00",
+  "next_run_pkt": "2026-11-28T08:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:11.190Z",
+      "checked_at": "2026-11-27T23:07:45.509Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:13.144Z",
+      "checked_at": "2026-11-27T23:07:47.664Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:14.275Z",
+      "checked_at": "2026-11-27T23:07:49.460Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:16.585Z",
+      "checked_at": "2026-11-27T23:07:51.458Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -290,7 +290,7 @@
           }
         }
       },
-      "source_date": "25 November 2026",
+      "source_date": "27 November 2026",
       "notes": [
         "Page states its formula: Panel Price = Wattage x Rs/Watt x 1.17 (GST). That is why its per-plate prices are higher than wattage x per-watt alone."
       ],
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:19.123Z",
+      "checked_at": "2026-11-27T23:07:54.644Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:21.382Z",
+      "checked_at": "2026-11-27T23:07:56.779Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-27T11:39:23.139Z",
+      "checked_at": "2026-11-27T23:07:59.366Z",
       "prices": {},
       "source_date": null,
       "notes": [
