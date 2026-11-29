@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-11-29T02:58:56+05:00",
-  "last_checked_utc": "2026-11-28T21:58:56.930Z",
+  "last_checked_pkt": "2026-11-29T08:26:07+05:00",
+  "last_checked_utc": "2026-11-29T03:26:07.119Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-11-29T04:00:00+05:00",
+  "next_run_pkt": "2026-11-29T12:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:44.876Z",
+      "checked_at": "2026-11-29T03:25:54.786Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:46.977Z",
+      "checked_at": "2026-11-29T03:25:56.935Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:48.262Z",
+      "checked_at": "2026-11-29T03:25:58.475Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -231,7 +231,7 @@
           }
         }
       },
-      "source_date": "28 November 2026 (Karachi wholesale)",
+      "source_date": "29 November 2026 (Karachi wholesale)",
       "notes": [
         "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
       ],
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:50.427Z",
+      "checked_at": "2026-11-29T03:26:00.715Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:53.551Z",
+      "checked_at": "2026-11-29T03:26:03.688Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:55.500Z",
+      "checked_at": "2026-11-29T03:26:05.635Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-28T21:58:56.930Z",
+      "checked_at": "2026-11-29T03:26:07.119Z",
       "prices": {},
       "source_date": null,
       "notes": [
