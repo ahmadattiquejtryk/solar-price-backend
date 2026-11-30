@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-11-30T06:00:36+05:00",
-  "last_checked_utc": "2026-11-30T01:00:36.070Z",
+  "last_checked_pkt": "2026-11-30T17:46:52+05:00",
+  "last_checked_utc": "2026-11-30T12:46:52.591Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-11-30T08:00:00+05:00",
+  "next_run_pkt": "2026-11-30T20:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,20 +13,20 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:21.794Z",
+      "checked_at": "2026-11-30T12:46:39.013Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
           "min": 37,
-          "max": 47,
-          "raw": "Most listings : Rs 37.0 – 47.0 /W"
+          "max": 43.5,
+          "raw": "Most listings : Rs 37.0 – 43.5 /W"
         },
         "brand_per_watt": {
           "Canadian Solar": {
             "per_watt_pkr": 42,
-            "listings": 21,
+            "listings": 22,
             "per_plate_pkr": {
-              "min": 23254,
+              "min": 23166,
               "max": 33000
             }
           },
@@ -67,39 +67,39 @@
           "3kw": {
             "pkr": {
               "min": 266050,
-              "max": 372899,
-              "raw": "3 kW system Rs 266,050 – Rs 372,899"
+              "max": 370442,
+              "raw": "3 kW system Rs 266,050 – Rs 370,442"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "5kw": {
             "pkr": {
-              "min": 394975,
-              "max": 587349,
-              "raw": "5 kW system Rs 394,975 – Rs 587,349"
+              "min": 395575,
+              "max": 583663,
+              "raw": "5 kW system Rs 395,575 – Rs 583,663"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "10kw": {
             "pkr": {
-              "min": 779344,
-              "max": 1238697,
-              "raw": "10 kW system Rs 779,344 – Rs 1,238,697"
+              "min": 779926,
+              "max": 1231326,
+              "raw": "10 kW system Rs 779,926 – Rs 1,231,326"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "15kw": {
             "pkr": {
               "min": 1054350,
-              "max": 1714229,
-              "raw": "15 kW system Rs 1,054,350 – Rs 1,714,229"
+              "max": 1703582,
+              "raw": "15 kW system Rs 1,054,350 – Rs 1,703,582"
             },
             "note": "Panels, inverter and installation, no battery"
           }
         },
         "plate_585w_typical_pkr": 22113
       },
-      "source_date": "29 Nov 2026 12:52 pm PKT",
+      "source_date": "30 Nov 2026 1:54 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:24.077Z",
+      "checked_at": "2026-11-30T12:46:41.467Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -121,20 +121,20 @@
           "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
         },
         "plate_585w_pkr": {
-          "min": 21700,
-          "max": 26100,
-          "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,700 – 26,100"
+          "min": 21900,
+          "max": 26300,
+          "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,900 – 26,300"
         },
         "brand_table_per_watt_pkr": {
           "Jinko Solar N-Type 585W Tiger Neo": {
-            "min": 39.2,
-            "max": 40.7,
-            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.20 – 40.70"
+            "min": 39.63,
+            "max": 41.13,
+            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.63 – 41.13"
           },
           "Canadian Solar TOPCon 585W": {
-            "min": 41.88,
-            "max": 43.28,
-            "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 41.88 – 43.28"
+            "min": 41.79,
+            "max": 43.19,
+            "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 41.79 – 43.19"
           },
           "Longi Solar Hi-MO 7 610W": {
             "min": 45.08,
@@ -158,7 +158,7 @@
           }
         }
       },
-      "source_date": "27 November 2026 07:29 AM PKT",
+      "source_date": "30 November 2026 07:29 AM PKT",
       "notes": [
         "Hero benchmark and brand table are kept separately - they disagree on this page."
       ],
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:26.823Z",
+      "checked_at": "2026-11-30T12:46:42.869Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -231,7 +231,7 @@
           }
         }
       },
-      "source_date": "29 November 2026 (Karachi wholesale)",
+      "source_date": "30 November 2026 (Karachi wholesale)",
       "notes": [
         "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
       ],
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:28.977Z",
+      "checked_at": "2026-11-30T12:46:45.183Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:32.017Z",
+      "checked_at": "2026-11-30T12:46:48.437Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:34.014Z",
+      "checked_at": "2026-11-30T12:46:50.471Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-11-30T01:00:36.070Z",
+      "checked_at": "2026-11-30T12:46:52.591Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -552,10 +552,10 @@
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
           "min": 37,
-          "max": 47,
-          "raw": "Most listings : Rs 37.0 – 47.0 /W"
+          "max": 43.5,
+          "raw": "Most listings : Rs 37.0 – 43.5 /W"
         },
-        "source_date": "29 Nov 2026 12:52 pm PKT"
+        "source_date": "30 Nov 2026 1:54 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -564,16 +564,16 @@
           "max": 46,
           "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
         },
-        "source_date": "27 November 2026 07:29 AM PKT"
+        "source_date": "30 November 2026 07:29 AM PKT"
       }
     ],
     "brand_per_watt_by_source": {
       "solarrate": {
         "Canadian Solar": {
           "per_watt_pkr": 42,
-          "listings": 21,
+          "listings": 22,
           "per_plate_pkr": {
-            "min": 23254,
+            "min": 23166,
             "max": 33000
           }
         },
@@ -668,14 +668,14 @@
       },
       "checkprice_brand_table": {
         "Jinko Solar N-Type 585W Tiger Neo": {
-          "min": 39.2,
-          "max": 40.7,
-          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.20 – 40.70"
+          "min": 39.63,
+          "max": 41.13,
+          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 39.63 – 41.13"
         },
         "Canadian Solar TOPCon 585W": {
-          "min": 41.88,
-          "max": 43.28,
-          "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 41.88 – 43.28"
+          "min": 41.79,
+          "max": 43.19,
+          "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 41.79 – 43.19"
         },
         "Longi Solar Hi-MO 7 610W": {
           "min": 45.08,
@@ -744,9 +744,9 @@
     "plate_585w_pkr": {
       "solarrate_typical": 22113,
       "checkprice_range": {
-        "min": 21700,
-        "max": 26100,
-        "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,700 – 26,100"
+        "min": 21900,
+        "max": 26300,
+        "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,900 – 26,300"
       }
     },
     "inverters_pkr": {
@@ -924,32 +924,32 @@
       "3kw": {
         "pkr": {
           "min": 266050,
-          "max": 372899,
-          "raw": "3 kW system Rs 266,050 – Rs 372,899"
+          "max": 370442,
+          "raw": "3 kW system Rs 266,050 – Rs 370,442"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "5kw": {
         "pkr": {
-          "min": 394975,
-          "max": 587349,
-          "raw": "5 kW system Rs 394,975 – Rs 587,349"
+          "min": 395575,
+          "max": 583663,
+          "raw": "5 kW system Rs 395,575 – Rs 583,663"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "10kw": {
         "pkr": {
-          "min": 779344,
-          "max": 1238697,
-          "raw": "10 kW system Rs 779,344 – Rs 1,238,697"
+          "min": 779926,
+          "max": 1231326,
+          "raw": "10 kW system Rs 779,926 – Rs 1,231,326"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "15kw": {
         "pkr": {
           "min": 1054350,
-          "max": 1714229,
-          "raw": "15 kW system Rs 1,054,350 – Rs 1,714,229"
+          "max": 1703582,
+          "raw": "15 kW system Rs 1,054,350 – Rs 1,703,582"
         },
         "note": "Panels, inverter and installation, no battery"
       }
