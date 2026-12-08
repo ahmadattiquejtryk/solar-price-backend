@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-08T12:58:54+05:00",
-  "last_checked_utc": "2026-12-08T07:58:54.517Z",
+  "last_checked_pkt": "2026-12-09T03:11:04+05:00",
+  "last_checked_utc": "2026-12-08T22:11:04.415Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-08T16:00:00+05:00",
+  "next_run_pkt": "2026-12-09T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:40.963Z",
+      "checked_at": "2026-12-08T22:10:50.935Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -55,7 +55,7 @@
             }
           },
           "Astronergy": {
-            "per_watt_pkr": 38,
+            "per_watt_pkr": 37.8,
             "listings": 9,
             "per_plate_pkr": {
               "min": 21866,
@@ -66,40 +66,40 @@
         "system_cost_pkr": {
           "3kw": {
             "pkr": {
-              "min": 266805,
+              "min": 266630,
               "max": 370442,
-              "raw": "3 kW system Rs 266,805 – Rs 370,442"
+              "raw": "3 kW system Rs 266,630 – Rs 370,442"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "5kw": {
             "pkr": {
-              "min": 397208,
+              "min": 397544,
               "max": 580663,
-              "raw": "5 kW system Rs 397,208 – Rs 580,663"
+              "raw": "5 kW system Rs 397,544 – Rs 580,663"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "10kw": {
             "pkr": {
-              "min": 787415,
+              "min": 787889,
               "max": 1231326,
-              "raw": "10 kW system Rs 787,415 – Rs 1,231,326"
+              "raw": "10 kW system Rs 787,889 – Rs 1,231,326"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "15kw": {
             "pkr": {
-              "min": 1061955,
+              "min": 1061195,
               "max": 1703582,
-              "raw": "15 kW system Rs 1,061,955 – Rs 1,703,582"
+              "raw": "15 kW system Rs 1,061,195 – Rs 1,703,582"
             },
             "note": "Panels, inverter and installation, no battery"
           }
         },
         "plate_585w_typical_pkr": 22230
       },
-      "source_date": "7 Dec 2026 1:49 pm PKT",
+      "source_date": "8 Dec 2026 4:10 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:43.664Z",
+      "checked_at": "2026-12-08T22:10:53.095Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:45.098Z",
+      "checked_at": "2026-12-08T22:10:54.631Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:47.110Z",
+      "checked_at": "2026-12-08T22:10:56.682Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:50.481Z",
+      "checked_at": "2026-12-08T22:10:59.717Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:52.627Z",
+      "checked_at": "2026-12-08T22:11:02.316Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-08T07:58:54.517Z",
+      "checked_at": "2026-12-08T22:11:04.415Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -555,7 +555,7 @@
           "max": 43.5,
           "raw": "Most listings : Rs 37.5 – 43.5 /W"
         },
-        "source_date": "7 Dec 2026 1:49 pm PKT"
+        "source_date": "8 Dec 2026 4:10 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -602,7 +602,7 @@
           }
         },
         "Astronergy": {
-          "per_watt_pkr": 38,
+          "per_watt_pkr": 37.8,
           "listings": 9,
           "per_plate_pkr": {
             "min": 21866,
@@ -923,33 +923,33 @@
     "system_costs_solarrate_pkr": {
       "3kw": {
         "pkr": {
-          "min": 266805,
+          "min": 266630,
           "max": 370442,
-          "raw": "3 kW system Rs 266,805 – Rs 370,442"
+          "raw": "3 kW system Rs 266,630 – Rs 370,442"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "5kw": {
         "pkr": {
-          "min": 397208,
+          "min": 397544,
           "max": 580663,
-          "raw": "5 kW system Rs 397,208 – Rs 580,663"
+          "raw": "5 kW system Rs 397,544 – Rs 580,663"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "10kw": {
         "pkr": {
-          "min": 787415,
+          "min": 787889,
           "max": 1231326,
-          "raw": "10 kW system Rs 787,415 – Rs 1,231,326"
+          "raw": "10 kW system Rs 787,889 – Rs 1,231,326"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "15kw": {
         "pkr": {
-          "min": 1061955,
+          "min": 1061195,
           "max": 1703582,
-          "raw": "15 kW system Rs 1,061,955 – Rs 1,703,582"
+          "raw": "15 kW system Rs 1,061,195 – Rs 1,703,582"
         },
         "note": "Panels, inverter and installation, no battery"
       }
