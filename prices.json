@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-09T12:25:27+05:00",
-  "last_checked_utc": "2026-12-09T07:25:27.768Z",
+  "last_checked_pkt": "2026-12-10T06:14:23+05:00",
+  "last_checked_utc": "2026-12-10T01:14:23.353Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-09T16:00:00+05:00",
+  "next_run_pkt": "2026-12-10T08:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:15.454Z",
+      "checked_at": "2026-12-10T01:14:10.297Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -26,7 +26,7 @@
             "per_watt_pkr": 42,
             "listings": 22,
             "per_plate_pkr": {
-              "min": 23342,
+              "min": 23312,
               "max": 33000
             }
           },
@@ -74,9 +74,9 @@
           },
           "5kw": {
             "pkr": {
-              "min": 397544,
+              "min": 397744,
               "max": 580663,
-              "raw": "5 kW system Rs 397,544 – Rs 580,663"
+              "raw": "5 kW system Rs 397,744 – Rs 580,663"
             },
             "note": "Panels, inverter and installation, no battery"
           },
@@ -99,7 +99,7 @@
         },
         "plate_585w_typical_pkr": 22230
       },
-      "source_date": "8 Dec 2026 4:10 pm PKT",
+      "source_date": "9 Dec 2026 4:53 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:17.688Z",
+      "checked_at": "2026-12-10T01:14:12.741Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:19.137Z",
+      "checked_at": "2026-12-10T01:14:14.129Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -231,7 +231,7 @@
           }
         }
       },
-      "source_date": "8 December 2026 (Karachi wholesale)",
+      "source_date": "9 December 2026 (Karachi wholesale)",
       "notes": [
         "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
       ],
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:21.299Z",
+      "checked_at": "2026-12-10T01:14:16.354Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -290,7 +290,7 @@
           }
         }
       },
-      "source_date": "2 December 2026",
+      "source_date": "9 December 2026",
       "notes": [
         "Page states its formula: Panel Price = Wattage x Rs/Watt x 1.17 (GST). That is why its per-plate prices are higher than wattage x per-watt alone."
       ],
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:24.226Z",
+      "checked_at": "2026-12-10T01:14:19.318Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:26.438Z",
+      "checked_at": "2026-12-10T01:14:22.054Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-09T07:25:27.768Z",
+      "checked_at": "2026-12-10T01:14:23.353Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -555,7 +555,7 @@
           "max": 43.5,
           "raw": "Most listings : Rs 37.5 – 43.5 /W"
         },
-        "source_date": "8 Dec 2026 4:10 pm PKT"
+        "source_date": "9 Dec 2026 4:53 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -573,7 +573,7 @@
           "per_watt_pkr": 42,
           "listings": 22,
           "per_plate_pkr": {
-            "min": 23342,
+            "min": 23312,
             "max": 33000
           }
         },
@@ -931,9 +931,9 @@
       },
       "5kw": {
         "pkr": {
-          "min": 397544,
+          "min": 397744,
           "max": 580663,
-          "raw": "5 kW system Rs 397,544 – Rs 580,663"
+          "raw": "5 kW system Rs 397,744 – Rs 580,663"
         },
         "note": "Panels, inverter and installation, no battery"
       },
