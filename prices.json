@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-12T08:54:29+05:00",
-  "last_checked_utc": "2026-12-12T03:54:29.081Z",
+  "last_checked_pkt": "2026-12-13T03:52:39+05:00",
+  "last_checked_utc": "2026-12-12T22:52:39.924Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-12T12:00:00+05:00",
+  "next_run_pkt": "2026-12-13T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:15.342Z",
+      "checked_at": "2026-12-12T22:52:27.827Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -99,7 +99,7 @@
         },
         "plate_585w_typical_pkr": 22113
       },
-      "source_date": "11 Dec 2026 8:37 pm PKT",
+      "source_date": "12 Dec 2026 8:01 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:17.810Z",
+      "checked_at": "2026-12-12T22:52:29.748Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:19.483Z",
+      "checked_at": "2026-12-12T22:52:30.992Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:22.893Z",
+      "checked_at": "2026-12-12T22:52:33.136Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:25.732Z",
+      "checked_at": "2026-12-12T22:52:35.707Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:27.668Z",
+      "checked_at": "2026-12-12T22:52:37.881Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-12T03:54:29.081Z",
+      "checked_at": "2026-12-12T22:52:39.924Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -555,7 +555,7 @@
           "max": 43.5,
           "raw": "Most listings : Rs 37.3 – 43.5 /W"
         },
-        "source_date": "11 Dec 2026 8:37 pm PKT"
+        "source_date": "12 Dec 2026 8:01 pm PKT"
       },
       {
         "source": "CheckPrice",
