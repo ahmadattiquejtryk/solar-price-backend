@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-16T12:15:39+05:00",
-  "last_checked_utc": "2026-12-16T07:15:39.312Z",
+  "last_checked_pkt": "2026-12-17T01:07:29+05:00",
+  "last_checked_utc": "2026-12-16T20:07:29.764Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-16T16:00:00+05:00",
+  "next_run_pkt": "2026-12-17T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,13 +13,13 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:27.670Z",
+      "checked_at": "2026-12-16T20:07:17.946Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
           "min": 37.5,
-          "max": 43.8,
-          "raw": "Most listings : Rs 37.5 – 43.8 /W"
+          "max": 44,
+          "raw": "Most listings : Rs 37.5 – 44.0 /W"
         },
         "brand_per_watt": {
           "Canadian Solar": {
@@ -42,7 +42,7 @@
             "per_watt_pkr": 43,
             "listings": 16,
             "per_plate_pkr": {
-              "min": 22084,
+              "min": 22376,
               "max": 31175
             }
           },
@@ -67,39 +67,39 @@
           "3kw": {
             "pkr": {
               "min": 266454,
-              "max": 385426,
-              "raw": "3 kW system Rs 266,454 – Rs 385,426"
+              "max": 385952,
+              "raw": "3 kW system Rs 266,454 – Rs 385,952"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "5kw": {
             "pkr": {
-              "min": 398481,
-              "max": 580858,
-              "raw": "5 kW system Rs 398,481 – Rs 580,858"
+              "min": 398681,
+              "max": 584528,
+              "raw": "5 kW system Rs 398,681 – Rs 584,528"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "10kw": {
             "pkr": {
-              "min": 783750,
-              "max": 1240277,
-              "raw": "10 kW system Rs 783,750 – Rs 1,240,277"
+              "min": 783944,
+              "max": 1241856,
+              "raw": "10 kW system Rs 783,944 – Rs 1,241,856"
             },
             "note": "Panels, inverter and installation, no battery"
           },
           "15kw": {
             "pkr": {
               "min": 1060434,
-              "max": 1706511,
-              "raw": "15 kW system Rs 1,060,434 – Rs 1,706,511"
+              "max": 1708792,
+              "raw": "15 kW system Rs 1,060,434 – Rs 1,708,792"
             },
             "note": "Panels, inverter and installation, no battery"
           }
         },
-        "plate_585w_typical_pkr": 22113
+        "plate_585w_typical_pkr": 22230
       },
-      "source_date": "16 Dec 2026 12:47 am PKT",
+      "source_date": "16 Dec 2026 4:54 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:29.821Z",
+      "checked_at": "2026-12-16T20:07:19.970Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:31.175Z",
+      "checked_at": "2026-12-16T20:07:21.405Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:33.500Z",
+      "checked_at": "2026-12-16T20:07:23.529Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:36.139Z",
+      "checked_at": "2026-12-16T20:07:26.228Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:37.946Z",
+      "checked_at": "2026-12-16T20:07:28.168Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-16T07:15:39.312Z",
+      "checked_at": "2026-12-16T20:07:29.764Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -552,10 +552,10 @@
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
           "min": 37.5,
-          "max": 43.8,
-          "raw": "Most listings : Rs 37.5 – 43.8 /W"
+          "max": 44,
+          "raw": "Most listings : Rs 37.5 – 44.0 /W"
         },
-        "source_date": "16 Dec 2026 12:47 am PKT"
+        "source_date": "16 Dec 2026 4:54 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -589,7 +589,7 @@
           "per_watt_pkr": 43,
           "listings": 16,
           "per_plate_pkr": {
-            "min": 22084,
+            "min": 22376,
             "max": 31175
           }
         },
@@ -742,7 +742,7 @@
       }
     },
     "plate_585w_pkr": {
-      "solarrate_typical": 22113,
+      "solarrate_typical": 22230,
       "checkprice_range": {
         "min": 21800,
         "max": 26700,
@@ -924,32 +924,32 @@
       "3kw": {
         "pkr": {
           "min": 266454,
-          "max": 385426,
-          "raw": "3 kW system Rs 266,454 – Rs 385,426"
+          "max": 385952,
+          "raw": "3 kW system Rs 266,454 – Rs 385,952"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "5kw": {
         "pkr": {
-          "min": 398481,
-          "max": 580858,
-          "raw": "5 kW system Rs 398,481 – Rs 580,858"
+          "min": 398681,
+          "max": 584528,
+          "raw": "5 kW system Rs 398,681 – Rs 584,528"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "10kw": {
         "pkr": {
-          "min": 783750,
-          "max": 1240277,
-          "raw": "10 kW system Rs 783,750 – Rs 1,240,277"
+          "min": 783944,
+          "max": 1241856,
+          "raw": "10 kW system Rs 783,944 – Rs 1,241,856"
         },
         "note": "Panels, inverter and installation, no battery"
       },
       "15kw": {
         "pkr": {
           "min": 1060434,
-          "max": 1706511,
-          "raw": "15 kW system Rs 1,060,434 – Rs 1,706,511"
+          "max": 1708792,
+          "raw": "15 kW system Rs 1,060,434 – Rs 1,708,792"
         },
         "note": "Panels, inverter and installation, no battery"
       }
