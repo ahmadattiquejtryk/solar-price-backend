@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-17T22:00:59+05:00",
-  "last_checked_utc": "2026-12-17T17:00:59.246Z",
+  "last_checked_pkt": "2026-12-18T03:38:39+05:00",
+  "last_checked_utc": "2026-12-17T22:38:39.470Z",
   "data_age_hours": 0,
   "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-18T00:00:00+05:00",
+  "next_run_pkt": "2026-12-18T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:49.123Z",
+      "checked_at": "2026-12-17T22:38:27.928Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:50.742Z",
+      "checked_at": "2026-12-17T22:38:29.970Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:52.287Z",
+      "checked_at": "2026-12-17T22:38:31.217Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -245,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:54.413Z",
+      "checked_at": "2026-12-17T22:38:33.423Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -304,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:55.967Z",
+      "checked_at": "2026-12-17T22:38:36.206Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -475,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:57.810Z",
+      "checked_at": "2026-12-17T22:38:38.125Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -521,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-17T17:00:59.246Z",
+      "checked_at": "2026-12-17T22:38:39.470Z",
       "prices": {},
       "source_date": null,
       "notes": [
