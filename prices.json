@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-20T02:49:00+05:00",
-  "last_checked_utc": "2026-12-19T21:49:00.628Z",
+  "last_checked_pkt": "2026-12-20T06:36:21+05:00",
+  "last_checked_utc": "2026-12-20T01:36:21.263Z",
   "data_age_hours": 0,
-  "status": "stale",
+  "status": "fresh",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-20T04:00:00+05:00",
+  "next_run_pkt": "2026-12-20T08:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-19T21:48:49.426Z",
+      "checked_at": "2026-12-20T01:36:08.138Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -111,9 +111,9 @@
       "name": "CheckPrice",
       "url": "https://checkprice.pk/solar-panel-price-in-pakistan-today/",
       "kind": "panels",
-      "status": "failed",
-      "error": "fetch failed",
-      "checked_at": "2026-12-19T21:48:51.453Z",
+      "status": "ok",
+      "http_status": 200,
+      "checked_at": "2026-12-20T01:36:09.857Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -159,18 +159,20 @@
         }
       },
       "source_date": "18 December 2026 07:29 AM PKT",
-      "notes": [],
-      "kept_last_good_from": "2026-12-19T15:39:35.428Z",
-      "note": "Fetch or parse failed this run; last good value kept, not invented."
+      "notes": [
+        "Hero benchmark and brand table are kept separately - they disagree on this page."
+      ],
+      "conflicts": [],
+      "dealer_only": false
     },
     {
       "id": "solarpricepakistan",
       "name": "Solar Price Pakistan (Karachi)",
       "url": "https://solarpricepakistan.com.pk/solar-panel-price-in-karachi/",
       "kind": "panels",
-      "status": "failed",
-      "error": "fetch failed",
-      "checked_at": "2026-12-19T21:48:53.132Z",
+      "status": "ok",
+      "http_status": 200,
+      "checked_at": "2026-12-20T01:36:11.447Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Longi": {
@@ -194,7 +196,7 @@
           "Canadian": {
             "per_watt_pkr": {
               "min": 39.6,
-              "max": 41.25
+              "max": 41
             }
           },
           "Trina": {
@@ -205,7 +207,7 @@
           },
           "Astronergy": {
             "per_watt_pkr": {
-              "min": 39,
+              "min": 36,
               "max": 41
             }
           },
@@ -229,10 +231,12 @@
           }
         }
       },
-      "source_date": "19 December 2026 (Karachi wholesale)",
-      "notes": [],
-      "kept_last_good_from": "2026-12-19T15:39:36.987Z",
-      "note": "Fetch or parse failed this run; last good value kept, not invented."
+      "source_date": "20 December 2026 (Karachi wholesale)",
+      "notes": [
+        "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
+      ],
+      "conflicts": [],
+      "dealer_only": false
     },
     {
       "id": "jbmssolar",
@@ -241,7 +245,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-19T21:48:54.467Z",
+      "checked_at": "2026-12-20T01:36:15.111Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -300,7 +304,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-19T21:48:57.255Z",
+      "checked_at": "2026-12-20T01:36:17.700Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -471,7 +475,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-19T21:48:59.162Z",
+      "checked_at": "2026-12-20T01:36:19.547Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -517,7 +521,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-19T21:49:00.628Z",
+      "checked_at": "2026-12-20T01:36:21.263Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -552,6 +556,15 @@
           "raw": "Most listings : Rs 37.5 – 47.0 /W"
         },
         "source_date": "19 Dec 2026 10:38 am PKT"
+      },
+      {
+        "source": "CheckPrice",
+        "tier1_per_watt_pkr": {
+          "min": 37,
+          "max": 46,
+          "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
+        },
+        "source_date": "18 December 2026 07:29 AM PKT"
       }
     ],
     "brand_per_watt_by_source": {
@@ -597,8 +610,94 @@
           }
         }
       },
-      "solarpricepakistan_karachi": null,
-      "checkprice_brand_table": null,
+      "solarpricepakistan_karachi": {
+        "Longi": {
+          "per_watt_pkr": {
+            "min": 40,
+            "max": 43.5
+          }
+        },
+        "JA Solar": {
+          "per_watt_pkr": {
+            "min": 36.6,
+            "max": 41.5
+          }
+        },
+        "Jinko": {
+          "per_watt_pkr": {
+            "min": 38.25,
+            "max": 43.25
+          }
+        },
+        "Canadian": {
+          "per_watt_pkr": {
+            "min": 39.6,
+            "max": 41
+          }
+        },
+        "Trina": {
+          "per_watt_pkr": {
+            "min": 38.6,
+            "max": 42.15
+          }
+        },
+        "Astronergy": {
+          "per_watt_pkr": {
+            "min": 36,
+            "max": 41
+          }
+        },
+        "Inverex": {
+          "per_watt_pkr": {
+            "min": 40.76,
+            "max": 56
+          }
+        },
+        "Crown": {
+          "per_watt_pkr": {
+            "min": 42,
+            "max": 42.25
+          }
+        },
+        "AIKO": {
+          "per_watt_pkr": {
+            "min": 41,
+            "max": 44
+          }
+        }
+      },
+      "checkprice_brand_table": {
+        "Jinko Solar N-Type 585W Tiger Neo": {
+          "min": 41.08,
+          "max": 42.58,
+          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 41.08 – 42.58"
+        },
+        "Canadian Solar TOPCon 585W": {
+          "min": 42.1,
+          "max": 43.5,
+          "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 42.10 – 43.50"
+        },
+        "Longi Solar Hi-MO 7 610W": {
+          "min": 45.46,
+          "max": 46.86,
+          "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.46 – 46.86"
+        },
+        "JA Solar N-Type 590W": {
+          "min": 40.5,
+          "max": 42.8,
+          "raw": "JA Solar N-Type 590W DeepBlue 4.0 Pro SMBB Rs. 40.50 – 42.80"
+        },
+        "Trina Solar Vertex N 620W": {
+          "min": 41.2,
+          "max": 43,
+          "raw": "Trina Solar Vertex N (620W) 210mm Multi-Busbar N-Type Rs. 41.20 – 43.00"
+        },
+        "Astronergy Solar 585W": {
+          "min": 41,
+          "max": 42.5,
+          "raw": "Astronergy Solar 585W Astro N5 N-Type TOPCon Rs. 41.00 – 42.50"
+        }
+      },
       "jbmssolar_models": {
         "Jinko N-Type Bifacial 590W": {
           "per_watt_pkr": 45,
@@ -644,7 +743,11 @@
     },
     "plate_585w_pkr": {
       "solarrate_typical": 22230,
-      "checkprice_range": null
+      "checkprice_range": {
+        "min": 21800,
+        "max": 27100,
+        "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,800 – 27,100"
+      }
     },
     "inverters_pkr": {
       "3 kW string": {
