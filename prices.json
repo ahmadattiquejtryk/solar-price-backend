@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-22T19:45:13+05:00",
-  "last_checked_utc": "2026-12-22T14:45:13.642Z",
+  "last_checked_pkt": "2026-12-23T01:39:28+05:00",
+  "last_checked_utc": "2026-12-22T20:39:28.662Z",
   "data_age_hours": 0,
-  "status": "fresh",
+  "status": "stale",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-22T20:00:00+05:00",
+  "next_run_pkt": "2026-12-23T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:01.633Z",
+      "checked_at": "2026-12-22T20:39:15.468Z",
       "prices": {
         "typical_per_watt_pkr": 40,
         "most_listings_per_watt_pkr": {
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:03.453Z",
+      "checked_at": "2026-12-22T20:39:17.232Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37,
@@ -170,9 +170,9 @@
       "name": "Solar Price Pakistan (Karachi)",
       "url": "https://solarpricepakistan.com.pk/solar-panel-price-in-karachi/",
       "kind": "panels",
-      "status": "ok",
-      "http_status": 200,
-      "checked_at": "2026-12-22T14:45:05.048Z",
+      "status": "failed",
+      "error": "parse failed: no expected price pattern found in the fetched page (page may have changed layout)",
+      "checked_at": "2026-12-22T20:39:18.738Z",
       "prices": {
         "brand_per_watt_karachi_pkr": {
           "Astronergy": {
@@ -199,8 +199,8 @@
       "notes": [
         "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
       ],
-      "conflicts": [],
-      "dealer_only": false
+      "kept_last_good_from": "2026-12-22T14:45:05.048Z",
+      "note": "Fetch or parse failed this run; last good value kept, not invented."
     },
     {
       "id": "jbmssolar",
@@ -209,7 +209,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:07.165Z",
+      "checked_at": "2026-12-22T20:39:20.897Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -254,7 +254,7 @@
           }
         }
       },
-      "source_date": "16 December 2026",
+      "source_date": "23 December 2026",
       "notes": [
         "Page states its formula: Panel Price = Wattage x Rs/Watt x 1.17 (GST). That is why its per-plate prices are higher than wattage x per-watt alone."
       ],
@@ -268,7 +268,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:10.189Z",
+      "checked_at": "2026-12-22T20:39:25.434Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -439,7 +439,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:12.037Z",
+      "checked_at": "2026-12-22T20:39:27.054Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -485,7 +485,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-22T14:45:13.642Z",
+      "checked_at": "2026-12-22T20:39:28.662Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -574,26 +574,7 @@
           }
         }
       },
-      "solarpricepakistan_karachi": {
-        "Astronergy": {
-          "per_watt_pkr": {
-            "min": 36,
-            "max": 41
-          }
-        },
-        "Crown": {
-          "per_watt_pkr": {
-            "min": 42,
-            "max": 42.25
-          }
-        },
-        "AIKO": {
-          "per_watt_pkr": {
-            "min": 41,
-            "max": 44
-          }
-        }
-      },
+      "solarpricepakistan_karachi": null,
       "checkprice_brand_table": {
         "Jinko Solar N-Type 585W Tiger Neo": {
           "min": 41.38,
