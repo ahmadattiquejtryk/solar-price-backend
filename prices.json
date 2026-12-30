@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-30T15:10:58+05:00",
-  "last_checked_utc": "2026-12-30T10:10:58.060Z",
+  "last_checked_pkt": "2026-12-31T03:09:09+05:00",
+  "last_checked_utc": "2026-12-30T22:09:09.508Z",
   "data_age_hours": 0,
   "status": "stale",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-30T16:00:00+05:00",
+  "next_run_pkt": "2026-12-31T04:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:46.833Z",
+      "checked_at": "2026-12-30T22:08:58.651Z",
       "prices": {
         "typical_per_watt_pkr": 40.3,
         "most_listings_per_watt_pkr": {
@@ -113,38 +113,38 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:49.061Z",
+      "checked_at": "2026-12-30T22:09:00.240Z",
       "prices": {
         "tier1_per_watt_pkr": {
-          "min": 37,
-          "max": 46,
-          "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
+          "min": 37.5,
+          "max": 43,
+          "raw": "Tier-1 Per Watt Rs. 37.50 – 43.00 / W"
         },
         "plate_585w_pkr": {
-          "min": 21800,
-          "max": 27300,
-          "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,800 – 27,300"
+          "min": 21938,
+          "max": 25155,
+          "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,938 – 25,155"
         },
         "brand_table_per_watt_pkr": {
           "Jinko Solar N-Type 585W Tiger Neo": {
-            "min": 41.23,
-            "max": 42.73,
-            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 41.23 – 42.73"
+            "min": 37.5,
+            "max": 39.5,
+            "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 37.50 – 39.50"
           },
           "Canadian Solar TOPCon 585W": {
-            "min": 42.34,
-            "max": 43.74,
-            "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 42.34 – 43.74"
+            "min": 40.5,
+            "max": 41,
+            "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 40.50 – 41.00"
           },
           "Longi Solar Hi-MO 7 610W": {
-            "min": 45.63,
-            "max": 47.03,
-            "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.63 – 47.03"
+            "min": 39.25,
+            "max": 42.6,
+            "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 39.25 – 42.60"
           },
           "JA Solar N-Type 590W": {
-            "min": 40.5,
-            "max": 42.8,
-            "raw": "JA Solar N-Type 590W DeepBlue 4.0 Pro SMBB Rs. 40.50 – 42.80"
+            "min": 38,
+            "max": 40,
+            "raw": "JA Solar N-Type 590W DeepBlue 4.0 Pro SMBB Rs. 38.00 – 40.00"
           },
           "Trina Solar Vertex N 620W": {
             "min": 41.2,
@@ -152,9 +152,9 @@
             "raw": "Trina Solar Vertex N (620W) 210mm Multi-Busbar N-Type Rs. 41.20 – 43.00"
           },
           "Astronergy Solar 585W": {
-            "min": 41,
-            "max": 42.5,
-            "raw": "Astronergy Solar 585W Astro N5 N-Type TOPCon Rs. 41.00 – 42.50"
+            "min": 37,
+            "max": 39.25,
+            "raw": "Astronergy Solar 585W Astro N5 N-Type TOPCon Rs. 37.00 – 39.25"
           }
         }
       },
@@ -172,7 +172,7 @@
       "kind": "panels",
       "status": "failed",
       "error": "parse failed: no expected price pattern found in the fetched page (page may have changed layout)",
-      "checked_at": "2026-12-30T10:10:50.613Z",
+      "checked_at": "2026-12-30T22:09:01.526Z",
       "prices": null,
       "source_date": "30 December 2026 (Karachi wholesale)",
       "notes": [
@@ -186,7 +186,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:52.620Z",
+      "checked_at": "2026-12-30T22:09:03.914Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -245,7 +245,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:55.241Z",
+      "checked_at": "2026-12-30T22:09:06.604Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -416,7 +416,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:56.666Z",
+      "checked_at": "2026-12-30T22:09:08.315Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -462,7 +462,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-30T10:10:58.060Z",
+      "checked_at": "2026-12-30T22:09:09.508Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -501,9 +501,9 @@
       {
         "source": "CheckPrice",
         "tier1_per_watt_pkr": {
-          "min": 37,
-          "max": 46,
-          "raw": "Tier-1 Per Watt Rs. 37 – 46 / W"
+          "min": 37.5,
+          "max": 43,
+          "raw": "Tier-1 Per Watt Rs. 37.50 – 43.00 / W"
         },
         "source_date": "28 December 2026 07:29 AM PKT"
       }
@@ -554,24 +554,24 @@
       "solarpricepakistan_karachi": null,
       "checkprice_brand_table": {
         "Jinko Solar N-Type 585W Tiger Neo": {
-          "min": 41.23,
-          "max": 42.73,
-          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 41.23 – 42.73"
+          "min": 37.5,
+          "max": 39.5,
+          "raw": "Jinko Solar N-Type 585W Tiger Neo Bifacial TOPCon Rs. 37.50 – 39.50"
         },
         "Canadian Solar TOPCon 585W": {
-          "min": 42.34,
-          "max": 43.74,
-          "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 42.34 – 43.74"
+          "min": 40.5,
+          "max": 41,
+          "raw": "Canadian Solar TOPCon 585W BiHiKu7 Dual Glass Rs. 40.50 – 41.00"
         },
         "Longi Solar Hi-MO 7 610W": {
-          "min": 45.63,
-          "max": 47.03,
-          "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 45.63 – 47.03"
+          "min": 39.25,
+          "max": 42.6,
+          "raw": "Longi Solar Hi-MO 7 (610W) HPBC 2.0 / Bifacial Dual Glass Rs. 39.25 – 42.60"
         },
         "JA Solar N-Type 590W": {
-          "min": 40.5,
-          "max": 42.8,
-          "raw": "JA Solar N-Type 590W DeepBlue 4.0 Pro SMBB Rs. 40.50 – 42.80"
+          "min": 38,
+          "max": 40,
+          "raw": "JA Solar N-Type 590W DeepBlue 4.0 Pro SMBB Rs. 38.00 – 40.00"
         },
         "Trina Solar Vertex N 620W": {
           "min": 41.2,
@@ -579,9 +579,9 @@
           "raw": "Trina Solar Vertex N (620W) 210mm Multi-Busbar N-Type Rs. 41.20 – 43.00"
         },
         "Astronergy Solar 585W": {
-          "min": 41,
-          "max": 42.5,
-          "raw": "Astronergy Solar 585W Astro N5 N-Type TOPCon Rs. 41.00 – 42.50"
+          "min": 37,
+          "max": 39.25,
+          "raw": "Astronergy Solar 585W Astro N5 N-Type TOPCon Rs. 37.00 – 39.25"
         }
       },
       "jbmssolar_models": {
@@ -630,9 +630,9 @@
     "plate_585w_pkr": {
       "solarrate_typical": 22230,
       "checkprice_range": {
-        "min": 21800,
-        "max": 27300,
-        "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,800 – 27,300"
+        "min": 21938,
+        "max": 25155,
+        "raw": "585 Watt Plate Residential Standard (Top Selling) Rs. 21,938 – 25,155"
       }
     },
     "inverters_pkr": {
