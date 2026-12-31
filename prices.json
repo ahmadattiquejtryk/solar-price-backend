@@ -1,10 +1,10 @@
 {
-  "last_checked_pkt": "2026-12-31T05:15:36+05:00",
-  "last_checked_utc": "2026-12-31T00:15:36.582Z",
+  "last_checked_pkt": "2026-12-31T15:01:41+05:00",
+  "last_checked_utc": "2026-12-31T10:01:41.613Z",
   "data_age_hours": 0,
   "status": "stale",
   "stale_after_hours": 4,
-  "next_run_pkt": "2026-12-31T08:00:00+05:00",
+  "next_run_pkt": "2026-12-31T16:00:00+05:00",
   "sources": [
     {
       "id": "solarrate",
@@ -13,7 +13,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:22.649Z",
+      "checked_at": "2026-12-31T10:01:30.386Z",
       "prices": {
         "typical_per_watt_pkr": 40.3,
         "most_listings_per_watt_pkr": {
@@ -75,8 +75,8 @@
           "5kw": {
             "pkr": {
               "min": 397608,
-              "max": 598577,
-              "raw": "5 kW system Rs 397,608 – Rs 598,577"
+              "max": 603217,
+              "raw": "5 kW system Rs 397,608 – Rs 603,217"
             },
             "note": "Panels, inverter and installation, no battery"
           },
@@ -99,7 +99,7 @@
         },
         "plate_585w_typical_pkr": 22230
       },
-      "source_date": "30 Dec 2026 12:02 pm PKT",
+      "source_date": "31 Dec 2026 12:07 pm PKT",
       "notes": [
         "Dealer listings across Pakistan; typical is the site’s own typical, not an average of the brands below."
       ],
@@ -113,7 +113,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:25.423Z",
+      "checked_at": "2026-12-31T10:01:32.580Z",
       "prices": {
         "tier1_per_watt_pkr": {
           "min": 37.5,
@@ -172,9 +172,9 @@
       "kind": "panels",
       "status": "failed",
       "error": "parse failed: no expected price pattern found in the fetched page (page may have changed layout)",
-      "checked_at": "2026-12-31T00:15:28.161Z",
+      "checked_at": "2026-12-31T10:01:33.856Z",
       "prices": null,
-      "source_date": "30 December 2026 (Karachi wholesale)",
+      "source_date": "31 December 2026 (Karachi wholesale)",
       "notes": [
         "Karachi dealer prices typically 3-7% above wholesale, per the page itself. Sourced daily from Hall Road Lahore, Saddar Karachi, Raja Bazaar Islamabad."
       ]
@@ -186,7 +186,7 @@
       "kind": "panels",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:30.450Z",
+      "checked_at": "2026-12-31T10:01:35.936Z",
       "prices": {
         "models": {
           "Jinko N-Type Bifacial 590W": {
@@ -245,7 +245,7 @@
       "kind": "inverters",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:33.239Z",
+      "checked_at": "2026-12-31T10:01:38.696Z",
       "prices": {
         "inverter_pkr": {
           "3 kW string": {
@@ -416,7 +416,7 @@
       "kind": "systems",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:35.138Z",
+      "checked_at": "2026-12-31T10:01:40.070Z",
       "prices": {
         "system_10kw_pkr": {
           "on_grid": {
@@ -462,7 +462,7 @@
       "kind": "rules",
       "status": "ok",
       "http_status": 200,
-      "checked_at": "2026-12-31T00:15:36.582Z",
+      "checked_at": "2026-12-31T10:01:41.613Z",
       "prices": {},
       "source_date": null,
       "notes": [
@@ -496,7 +496,7 @@
           "max": 48,
           "raw": "Most listings : Rs 37.5 – 48.0 /W"
         },
-        "source_date": "30 Dec 2026 12:02 pm PKT"
+        "source_date": "31 Dec 2026 12:07 pm PKT"
       },
       {
         "source": "CheckPrice",
@@ -818,8 +818,8 @@
       "5kw": {
         "pkr": {
           "min": 397608,
-          "max": 598577,
-          "raw": "5 kW system Rs 397,608 – Rs 598,577"
+          "max": 603217,
+          "raw": "5 kW system Rs 397,608 – Rs 603,217"
         },
         "note": "Panels, inverter and installation, no battery"
       },
